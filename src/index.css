@@ -23,7 +23,7 @@
 
 @layer utilities {
   .dN {
-    display: none !important;
+    display: flex !important;
   }
 
   .mShow {
